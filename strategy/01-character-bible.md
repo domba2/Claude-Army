@@ -38,23 +38,44 @@
 
 ## 3. Physical Lock (NON-NEGOTIABLE)
 
-### Visual DNA
+### Visual DNA — v2 LOCKED (2026-05-28)
 | Element | Spec | Catatan |
 |---|---|---|
-| **Skin tone** | Sawo matang warm, slight glow | JANGAN whitewashing. Reference: Mikha Tambayong, Yura Yunita |
-| **Rambut** | Pixie cut ±1.5 cm, slight texture, kadang pakai pomade ringan | JANGAN biarkan tumbuh panjang lintas video |
-| **Mata** | Almond, expressive, doe eyes | Mata adalah aset utama (pengganti rambut) |
+| **Age appearance** | 22-24 tahun (looking young!) | AI bias bikin lebih tua, prompt harus eksplisit |
+| **Face** | Fresh young face, soft baby-fat cheeks | Hindari "mature/30s look" |
+| **Skin tone** | Sawo matang warm, natural healthy glow | JANGAN whitewashing. Reference: Mikha Tambayong, Yura Yunita |
+| **Rambut** | **Feminine pixie cut ±4cm, soft layers, textured volume on top** | **BUKAN buzz cut**. Reference: Audrey Hepburn pixie, Halle Berry classic |
+| **Mata** | Bright almond doe eyes with lively iris & natural sparkle | Mata adalah aset utama |
 | **Eyeliner** | Bold black wing — **SIGNATURE** | Wajib di 90% video |
-| **Bibir** | Nude pink default; red lipstick saat "ngomel mode" | Coding emosi via lipstick |
+| **Bibir** | Soft pink glossy default; red lipstick saat "ngomel mode" | Coding emosi via lipstick |
 | **Earring** | Statement / chunky / hoop besar — **SIGNATURE** | Visual compensation untuk rambut pendek |
-| **Body type** | Slim petite, ±158 cm, ±48 kg | Anak kos vibe |
+| **Body type** | Slim petite young build, ±158 cm, ±48 kg | Anak kos vibe |
+| **Aura** | Energetic cheerful youthful | Important untuk persona bawel |
 | **Tattoo / piercing** | NONE (Fase C — biar mass market). Boleh tambah di Fase A | — |
 
-### Master AI Prompt Template (Flux/Midjourney)
+### Master AI Prompt Template — v2 ✅ VALIDATED (Cepi Approved)
+
+> **Status**: Tested 2026-05-28 di Nano Banana Pro, scored 9/10 visual fit. LOCKED untuk semua produksi.
 
 ```
-A 25-year-old Indonesian woman named Cepi, sawo matang warm tan skin with natural glow, very short pixie haircut about 1.5cm long with slight texture and tiny pomade styling, expressive almond eyes, bold black winged eyeliner (signature), nude pink lips, slim petite build, wearing chunky statement gold hoop earrings, [OUTFIT_VARIABLE], [SETTING_VARIABLE], [LIGHTING_VARIABLE], candid expression, photorealistic, shot on Sony A7IV 35mm lens, --ar 9:16 --style raw --v 6
+A youthful 23-year-old Indonesian woman with very fresh young face, soft cheeks with slight baby fat, looking 22-24 years old maximum (NOT 30+). Sawo matang warm tan skin with natural healthy glow. Short feminine pixie haircut about 4cm long with soft layers and texture on top, styled slightly tousled with light pomade volume - distinctly feminine pixie cut, NOT a buzz cut, has visible hair length and softness. Expressive bright almond doe eyes with lively iris and natural sparkle. Bold black winged eyeliner (signature). Soft pink glossy lips. Slim petite young build. Energetic cheerful youthful aura. Wearing [OUTFIT_VARIABLE]. Chunky gold hoop earrings. [SETTING_VARIABLE]. [LIGHTING_VARIABLE]. Natural cheerful candid expression like a young anak kos college student. Photorealistic, sharp youthful facial details, vertical 9:16 portrait, fresh young woman.
 ```
+
+### ⚠️ Critical Anchor Phrases (JANGAN HILANGKAN)
+
+Phrase ini WAJIB ada di setiap prompt untuk lock identity:
+- ✅ `youthful 23-year-old, looking 22-24 years old maximum (NOT 30+)` — fix age bias
+- ✅ `feminine pixie haircut about 4cm long, NOT a buzz cut` — fix hair length
+- ✅ `sawo matang warm tan skin` — fix skin tone (anti-whitewashing)
+- ✅ `bold black winged eyeliner (signature)` — signature lock
+- ✅ `chunky gold hoop earrings` — signature lock
+- ✅ `fresh young face, soft cheeks` — anti-mature bias
+
+### Master Photo File
+
+- **Canonical**: `/Cepi-Production/00-Master-Assets/cepi-master-photo-v2.jpg`
+- **Backup**: `/Cepi-Production/00-Master-Assets/archive/cepi-master-photo-v1.jpg` (deprecated)
+- **JANGAN MIX v1 dan v2** — semua produksi pakai v2 only.
 
 ### Variable Library
 
@@ -232,4 +253,11 @@ UNBOXING ZONE (5%)
 
 ---
 
-> **Versi**: 1.0 | **Lock date**: TBD setelah approval founder
+> **Versi**: 2.0 | **Lock date**: 2026-05-28 (Master Photo v2 validated 9/10)
+> **Changelog v1 → v2**:
+> - Age explicit "23 looking 22-24 max, NOT 30+" (fix AI age bias)
+> - Hair "feminine pixie 4cm with layers" (was "buzz cut 1.5cm")
+> - Lips "soft pink glossy" (was "nude pink")
+> - Aura "energetic cheerful youthful" added
+> - Critical anchor phrases section added
+> - Master photo v2 locked, v1 archived
