@@ -12,10 +12,10 @@
 | **USP** | Cewek cepak (pixie ~1.5cm) + sawo matang + bawel relatable |
 | **Vibe Fase 1** | **C — Effortless Natural / Anak Kos** (mass market, growth-friendly) |
 | **Vibe Fase 2 (post-100K)** | **A — Cute Tomboy** (premium endorsement-friendly) |
-| **Platform** | TikTok (primary, growth engine) + Instagram (secondary, brand vault) |
+| **Platform Strategy** | **Asymmetric 80/20** — TikTok primary (growth engine), Instagram brand vault |
 | **Format Utama** | Video 15 detik vertical 9:16 |
 | **Monetisasi** | Shopee Affiliate → Live Shopping → Brand Endorsement |
-| **Target 60 hari** | 100K followers (TikTok primary), Rp 10–20jt/bulan affiliate earning |
+| **Target 60 hari** | 100K total (TikTok 80K + IG 20K), Rp 10–20jt/bulan affiliate earning |
 
 ---
 
@@ -28,6 +28,7 @@
 | **[03-week1-scripts.md](./03-week1-scripts.md)** | 30 script 15-detik siap produksi (Hari 1–7) | Scriptwriter, video editor |
 | **[04-evolution-roadmap.md](./04-evolution-roadmap.md)** | Strategi pivot C → A pasca 100K followers | CMO, brand manager |
 | **[05-kpi-tracker.md](./05-kpi-tracker.md)** | Weekly KPI template + benchmark per fase | Analyst, reporting |
+| **[06-platform-strategy.md](./06-platform-strategy.md)** | **Asymmetric 80/20 strategy** TikTok vs IG, cross-post matrix, IG-exclusive content | CMO, content manager |
 
 ---
 

@@ -4,20 +4,29 @@
 
 ---
 
-## Posting Cadence Summary
+## Posting Cadence Summary (Asymmetric 80/20)
 
-| Fase | Minggu | TikTok/hari | IG Reels/hari | IG Story | Total Video/Minggu |
-|---|---|---|---|---|---|
-| 1 — Ignition | 1–2 | 3 | 2 | 3–5 | 35 |
-| 2 — Validation | 3–4 | 4 | 3 | 5 | 49 |
-| 3 — Scaling | 5–6 | 4–5 | 3 | 5–8 | 56 |
-| 4 — Domination | 7–8 | 5 | 3 | 8+ | 56 |
+| Fase | Mgg | TT/hari | IG Reels/hari | IG Story/hari | IG Feed/mgg | IG Live/mgg |
+|---|---|---|---|---|---|---|
+| 1 — Ignition | 1–2 | 3 | 1 (cross-post) | 1–2 | 1 carousel | 0 |
+| 2 — Validation | 3–4 | 4 | 1–2 (cross-post) | 3–5 | 2 carousel | 0 |
+| 3 — Scaling | 5–6 | 4–5 | 2 (1 cross + 1 unique) | 5–7 | 3 carousel | 1 |
+| 4 — Domination | 7–8 | 5 | 3 (mix) | 8+ | 3 carousel + 1 photo | 1–2 |
 
-**Slot waktu posting (TikTok primary)**:
-- 🌅 06.30 — Pre-morning scroll (WIB commuter)
-- 🍱 12.15 — Lunch break peak
-- 🌆 19.00 — Prime time after work
-- 🌙 21.30 — Late night scroll (Fase 3+ tambahan)
+> **Strategy**: TikTok = primary growth engine (90% effort awal), IG = brand vault & cross-post smart (10% effort awal, scale ke 35% di Fase 4). Detail di `06-platform-strategy.md`.
+
+**Slot waktu posting**:
+- **TikTok** (priority):
+  - 🌅 06.30 — Pre-morning scroll (WIB commuter)
+  - 🍱 12.15 — Lunch break peak
+  - 🌆 19.00 — Prime time after work
+  - 🌙 21.30 — Late night scroll (Fase 3+ tambahan)
+- **IG Reels** (delayed cross-post, 24 jam after TikTok):
+  - ⏰ 11.00 — Mid-morning office break
+  - 🌃 20.30 — Late evening peak
+- **IG Stories** (sebar sepanjang hari): 08.00, 13.00, 17.00, 22.00
+
+⚠️ **Cross-Post Rule**: JANGAN upload TikTok video bermark watermark TT ke IG Reels. Re-export dari CapCut tanpa watermark + caption rewrite + delay 24 jam. Lihat matrix lengkap di `06-platform-strategy.md`.
 
 ---
 
