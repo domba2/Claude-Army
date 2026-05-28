@@ -4,20 +4,39 @@
 
 ---
 
-## 🎯 KPI Targets per Phase
+## 🎯 KPI Targets per Phase (Asymmetric 80/20)
 
 ### Master Target Table
 
 | Metric | Mgg 2 | Mgg 4 | Mgg 6 | Mgg 8 |
 |---|---|---|---|---|
-| **Followers TikTok** | 3K | 20K | 50K | 75K+ |
-| **Followers IG** | 2K | 10K | 20K | 30K+ |
-| **Avg views/video** | 20K | 100K | 300K | 500K |
-| **Engagement rate** | >8% | >7% | >6% | >5% |
-| **Total video posted** | 35 | 84 | 140 | 196 |
-| **Affiliate clicks/hari** | 0 | 50 | 300 | 1000+ |
-| **Shopee earning/bulan** | 0 | Rp 500K | Rp 5jt | Rp 15jt+ |
-| **Brand deal closed** | 0 | 0 | 0–1 | 2–4 |
+| **TikTok followers** ⭐ Primary | 4K | 25K | 60K | **80K** |
+| **IG followers** Secondary | 1K | 5K | 12K | **20K** |
+| **TOTAL followers** | 5K | 30K | 72K | **100K+** |
+| TT views/video avg | 20K | 100K | 350K | 500K |
+| IG Reels views avg | 5K | 30K | 80K | 150K |
+| TT engagement rate | >8% | >7% | >6% | >5% |
+| IG engagement rate | >7% | >6% | >5% | >4% |
+| **Total video posted (TT+IG)** | 42 | 95 | 154 | 210 |
+| Affiliate clicks/hari | 0 | 50 | 300 | 1000+ |
+| Shopee earning TT | 0 | Rp 400K | Rp 4jt | Rp 12jt |
+| Shopee earning IG | 0 | Rp 100K | Rp 1jt | Rp 3jt |
+| **Total earning/bulan** | 0 | Rp 500K | Rp 5jt | **Rp 15jt** |
+| Brand deal closed | 0 | 0 | 0–1 | 2–4 |
+
+### Platform-Specific Health Indicators
+
+**TikTok** (primary growth engine):
+- ✅ FYP rate >70% (source of follow)
+- ✅ Watch time >75% completion
+- ✅ Share rate >2% (viral velocity proxy)
+- ✅ Profile visit rate >8% per video
+
+**IG** (brand vault):
+- ✅ Save rate >5% (kunci IG algo)
+- ✅ Reach non-followers >40% (Reels push success)
+- ✅ Story completion rate >70%
+- ✅ Profile visit dari Reels >10%
 
 ---
 
